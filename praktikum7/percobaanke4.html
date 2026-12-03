@@ -15,7 +15,7 @@
         const pesan = document.querySelector("#pesan");
 
         function tampilkanSapaan() {
-            const nama = inputNama.value;
+            const nama = inputNama.value.trim();
             pesan.textContent = nama === "" ?
                 "silahkan isi nama" : "halo, " + nama + "!";
         }
